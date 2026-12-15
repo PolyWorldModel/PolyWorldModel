@@ -8,6 +8,12 @@
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
+<p align="center">
+  <strong>微信交流群 · 掃碼加入</strong><br>
+  <a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="280" alt="PolyWorldModel 微信交流群二維碼"></a><br>
+  若二維碼已失效，請<a href="mailto:polyworldmodel@163.com">電郵聯絡我們</a>。
+</p>
+
 <p align="center"><a href="https://polyworldmodel.pages.dev/"><img src="docs/university-square.jpg" width="100%" alt="大學廣場 · 開發版 AI 增強全景"></a></p>
 
 ## Vision｜研究願景
@@ -63,14 +69,6 @@ $$
 
 **PolyWorldModel Team**<br>
 [polyworldmodel@163.com](mailto:polyworldmodel@163.com)
-
-<details>
-<summary>微信交流群 · 掃碼加入</summary>
-
-<p>請於 2026 年 12 月 22 日前使用微信掃碼加入。若二維碼已失效，請電郵聯絡我們。</p>
-<a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="328" alt="PolyWorldModel 微信交流群二維碼"></a>
-
-</details>
 
 獨立研究項目，並非校方出品。
 

@@ -8,6 +8,12 @@
 
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
+<p align="center">
+  <strong>WeChat group · Scan to join</strong><br>
+  <a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="280" alt="PolyWorldModel WeChat group QR code"></a><br>
+  If the code has expired, <a href="mailto:polyworldmodel@163.com">email us for a new one</a>.
+</p>
+
 <p align="center"><a href="https://polyworldmodel.pages.dev/"><img src="docs/university-square.jpg" width="100%" alt="University Square · AI-enhanced panorama from the development build"></a></p>
 
 ## Vision
@@ -67,14 +73,6 @@ The campus is our starting point. We aim to extend this approach to transit stat
 
 **PolyWorldModel Team**<br>
 [polyworldmodel@163.com](mailto:polyworldmodel@163.com)
-
-<details>
-<summary>WeChat group · Scan to join</summary>
-
-<p>Scan with WeChat before 22 December 2026. If the code has expired, email us for a new one.</p>
-<a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="328" alt="PolyWorldModel WeChat group QR code"></a>
-
-</details>
 
 An independent research project, unaffiliated with the university.
 

@@ -8,6 +8,12 @@
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <strong>한국어</strong></p>
 
+<p align="center">
+  <strong>WeChat 교류 그룹 참여</strong><br>
+  <a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="280" alt="PolyWorldModel WeChat 그룹 QR 코드"></a><br>
+  코드가 만료되면 <a href="mailto:polyworldmodel@163.com">이메일로 문의해 주세요</a>.
+</p>
+
 <p align="center"><a href="https://polyworldmodel.pages.dev/"><img src="docs/university-square.jpg" width="100%" alt="대학 광장 · 개발 버전의 AI 보정 파노라마"></a></p>
 
 ## Vision｜연구 비전
@@ -63,14 +69,6 @@ $$
 
 **PolyWorldModel Team**<br>
 [polyworldmodel@163.com](mailto:polyworldmodel@163.com)
-
-<details>
-<summary>WeChat 교류 그룹 참여</summary>
-
-<p>2026년 12월 22일 전에 WeChat으로 스캔해 주세요. 코드가 만료되면 이메일로 문의해 주세요.</p>
-<a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="328" alt="PolyWorldModel WeChat 그룹 QR 코드"></a>
-
-</details>
 
 대학에서 제작하지 않은 독립 연구 프로젝트입니다.
 
