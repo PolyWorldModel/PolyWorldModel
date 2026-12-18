@@ -9,9 +9,7 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
 <p align="center">
-  <strong>微信交流群 · 掃碼加入</strong><br>
-  <a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="280" alt="PolyWorldModel 微信交流群二維碼"></a><br>
-  若二維碼已失效，請<a href="mailto:polyworldmodel@163.com">電郵聯絡我們</a>。
+  <strong><a href="https://discord.gg/3MFVmUaV7B">加入 Discord</a></strong> &nbsp;·&nbsp; <a href="https://github.com/PolyWorldModel/PolyWorldModel/issues">GitHub Issues</a> &nbsp;·&nbsp; <a href="mailto:polyworldmodel@163.com">聯絡團隊</a>
 </p>
 
 <p align="center"><a href="https://polyworldmodel.pages.dev/"><img src="docs/university-square.jpg" width="100%" alt="大學廣場 · 開發版 AI 增強全景"></a></p>

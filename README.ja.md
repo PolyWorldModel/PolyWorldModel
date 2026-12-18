@@ -9,9 +9,7 @@
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <strong>日本語</strong> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
 <p align="center">
-  <strong>WeChat 交流グループに参加</strong><br>
-  <a href="docs/wechat-group.jpg"><img src="docs/wechat-group.jpg" width="280" alt="PolyWorldModel の WeChat グループ用 QR コード"></a><br>
-  期限切れの場合は<a href="mailto:polyworldmodel@163.com">メールでご連絡ください</a>。
+  <strong><a href="https://discord.gg/3MFVmUaV7B">Discord に参加</a></strong> &nbsp;·&nbsp; <a href="https://github.com/PolyWorldModel/PolyWorldModel/issues">GitHub Issues</a> &nbsp;·&nbsp; <a href="mailto:polyworldmodel@163.com">メールで連絡</a>
 </p>
 
 <p align="center"><a href="https://polyworldmodel.pages.dev/"><img src="docs/university-square.jpg" width="100%" alt="大学広場 · 開発版の AI 補正パノラマ"></a></p>
