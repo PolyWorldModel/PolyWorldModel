@@ -81,3 +81,9 @@ An independent research project, unaffiliated with the university.
 - **Spatial data** — 3D Visualisation Map © The Government of the Hong Kong Special Administrative Region · [Lands Department](https://3d.map.gov.hk/)
 
 </details>
+
+## License
+
+This repository is licensed under `ApacheNC-1.0`, an Apache-style source-available license that grants rights to everyone except Anthropic, PBC and its defined affiliates and systems. It is not the Apache License 2.0 and is not an OSI-approved Open Source license.
+
+[![License: ApacheNC-1.0](https://img.shields.io/badge/License-ApacheNC--1.0-red.svg)](https://github.com/PolyWorldModel/apache-no-claude/blob/main/LICENSE)
