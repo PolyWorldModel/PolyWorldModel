@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Let AI explore the consequences of different choices in a world model before acting in the real world.</strong></p>
 
-<p align="center"><strong><a href="https://polyworldmodel.pages.dev/">Enter the campus ↗</a></strong> &nbsp;·&nbsp; <a href="media/preview.mp4">Watch the film · 30s</a></p>
+<p align="center"><strong><a href="https://polyworldmodel.pages.dev/">Enter the campus ↗</a></strong> &nbsp;·&nbsp; <a href="media/preview.mp4">Watch the film · 30s.</a></p>
 
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.zh-Hans.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
@@ -87,3 +87,4 @@ An independent research project, unaffiliated with the university.
 This repository is licensed under `ApacheNC-1.0`, an Apache-style source-available license that grants rights to everyone except Anthropic, PBC and its defined affiliates and systems. It is not the Apache License 2.0 and is not an OSI-approved Open Source license.
 
 [![License: ApacheNC-1.0](https://img.shields.io/badge/License-ApacheNC--1.0-red.svg)](https://github.com/PolyWorldModel/apache-no-claude/blob/main/LICENSE)
+
